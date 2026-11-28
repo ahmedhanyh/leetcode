@@ -48,4 +48,4 @@ In this example, the second and third sentences (underlined) have the same numbe
 
 ---
 
-**My Solution:** [2114-Maximum-Number-of-Words-Found-in-Sentences.py](./2114-Maximum-Number-of-Words-Found-in-Sentences.py)
+**My Solution:** [2114-Maximum-Number-of-Words-Found-in-Sentences.c](./2114-Maximum-Number-of-Words-Found-in-Sentences.c)
