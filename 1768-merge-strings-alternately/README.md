@@ -54,4 +54,4 @@ merged: a p b q c   d
 
 ---
 
-**My Solution:** [1768-Merge-Strings-Alternately.c](./1768-Merge-Strings-Alternately.c)
+**My Solution:** [1768-Merge-Strings-Alternately.py](./1768-Merge-Strings-Alternately.py)
