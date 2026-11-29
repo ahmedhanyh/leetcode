@@ -10,6 +10,5 @@ void merge(int* nums1, int nums1Size, int m, int* nums2, int nums2Size, int n) {
     }
     while (i < m) result[current++] = nums1[i++];
     while (j < n) result[current++] = nums2[j++];
-    for (int k = 0; k < m + n; k++)
-        nums1[k] = result[k];
+    memcpy(nums1, result, sizeof(int) * (m + n));
 }
