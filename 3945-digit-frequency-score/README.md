@@ -55,4 +55,4 @@
 
 ---
 
-**My Solution:** [3945-Digit-Frequency-Score.py](./3945-Digit-Frequency-Score.py)
+**My Solution:** [3945-Digit-Frequency-Score.c](./3945-Digit-Frequency-Score.c)
