@@ -49,4 +49,4 @@
 
 ---
 
-**My Solution:** [1684-Count-the-Number-of-Consistent-Strings.c](./1684-Count-the-Number-of-Consistent-Strings.c)
+**My Solution:** [1684-Count-the-Number-of-Consistent-Strings.py](./1684-Count-the-Number-of-Consistent-Strings.py)
