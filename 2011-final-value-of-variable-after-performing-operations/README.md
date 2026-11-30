@@ -66,4 +66,4 @@ X--: X is decremented by 1, X = 1 - 1 = 0.
 
 ---
 
-**My Solution:** [2011-Final-Value-of-Variable-After-Performing-Operations.py](./2011-Final-Value-of-Variable-After-Performing-Operations.py)
+**My Solution:** [2011-Final-Value-of-Variable-After-Performing-Operations.c](./2011-Final-Value-of-Variable-After-Performing-Operations.c)
