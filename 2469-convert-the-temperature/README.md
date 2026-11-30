@@ -46,4 +46,4 @@
 
 ---
 
-**My Solution:** [2469-Convert-the-Temperature.c](./2469-Convert-the-Temperature.c)
+**My Solution:** [2469-Convert-the-Temperature.py](./2469-Convert-the-Temperature.py)
