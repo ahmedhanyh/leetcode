@@ -34,4 +34,4 @@ Given a <strong>positive</strong> integer <code>n</code>, return <em>the smalles
 
 ---
 
-**My Solution:** [2413-Smallest-Even-Multiple.py](./2413-Smallest-Even-Multiple.py)
+**My Solution:** [2413-Smallest-Even-Multiple.c](./2413-Smallest-Even-Multiple.c)
