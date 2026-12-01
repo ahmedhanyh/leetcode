@@ -60,4 +60,4 @@
 
 ---
 
-**My Solution:** [3289-The-Two-Sneaky-Numbers-of-Digitville.c](./3289-The-Two-Sneaky-Numbers-of-Digitville.c)
+**My Solution:** [3289-The-Two-Sneaky-Numbers-of-Digitville.py](./3289-The-Two-Sneaky-Numbers-of-Digitville.py)
