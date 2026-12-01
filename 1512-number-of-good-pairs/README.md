@@ -45,4 +45,4 @@
 
 ---
 
-**My Solution:** [1512-Number-of-Good-Pairs.c](./1512-Number-of-Good-Pairs.c)
+**My Solution:** [1512-Number-of-Good-Pairs.py](./1512-Number-of-Good-Pairs.py)
