@@ -56,4 +56,4 @@
 
 ---
 
-**My Solution:** [3701-Compute-Alternating-Sum.c](./3701-Compute-Alternating-Sum.c)
+**My Solution:** [3701-Compute-Alternating-Sum.py](./3701-Compute-Alternating-Sum.py)
