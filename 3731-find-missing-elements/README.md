@@ -62,4 +62,4 @@
 
 ---
 
-**My Solution:** [3731-Find-Missing-Elements.py](./3731-Find-Missing-Elements.py)
+**My Solution:** [3731-Find-Missing-Elements.c](./3731-Find-Missing-Elements.c)
