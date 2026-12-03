@@ -48,4 +48,4 @@
 
 ---
 
-**My Solution:** [3190-Find-Minimum-Operations-to-Make-All-Elements-Divisible-by-Three.c](./3190-Find-Minimum-Operations-to-Make-All-Elements-Divisible-by-Three.c)
+**My Solution:** [3190-Find-Minimum-Operations-to-Make-All-Elements-Divisible-by-Three.py](./3190-Find-Minimum-Operations-to-Make-All-Elements-Divisible-by-Three.py)
