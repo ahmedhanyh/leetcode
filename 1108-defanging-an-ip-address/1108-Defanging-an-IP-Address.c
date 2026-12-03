@@ -3,9 +3,8 @@ char * defangIPaddr(char * address){
     int current = 0;
     for (int i = 0; address[i]; i++) {
         if (address[i] == '.') {
-            defangedAddress[current++] = '[';
-            defangedAddress[current++] = '.';
-            defangedAddress[current++] = ']';
+            strcpy(defangedAddress + current, "[.]");
+            current += 3;
         } else {
             defangedAddress[current++] = address[i];
         }
