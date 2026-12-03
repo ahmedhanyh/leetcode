@@ -27,4 +27,4 @@
 
 ---
 
-**My Solution:** [1108-Defanging-an-IP-Address.c](./1108-Defanging-an-IP-Address.c)
+**My Solution:** [1108-Defanging-an-IP-Address.py](./1108-Defanging-an-IP-Address.py)
