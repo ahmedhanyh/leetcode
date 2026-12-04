@@ -59,4 +59,4 @@
 
 ---
 
-**My Solution:** [3794-Reverse-String-Prefix.c](./3794-Reverse-String-Prefix.c)
+**My Solution:** [3794-Reverse-String-Prefix.py](./3794-Reverse-String-Prefix.py)
