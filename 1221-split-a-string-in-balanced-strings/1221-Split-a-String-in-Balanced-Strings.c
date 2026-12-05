@@ -3,10 +3,7 @@ int balancedStringSplit(char* s) {
     while (*s) {
         if (*s++ == 'L') count++;
         else             count--;
-        if (!count) {
-            countMax++;
-            count = 0;
-        }
+        if (!count)   countMax++;
     }
     return countMax;
 }
