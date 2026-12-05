@@ -64,4 +64,4 @@
 
 ---
 
-**My Solution:** [3658-GCD-of-Odd-and-Even-Sums.c](./3658-GCD-of-Odd-and-Even-Sums.c)
+**My Solution:** [3658-GCD-of-Odd-and-Even-Sums.py](./3658-GCD-of-Odd-and-Even-Sums.py)
