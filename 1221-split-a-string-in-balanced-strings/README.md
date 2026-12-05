@@ -53,4 +53,4 @@ Note that s cannot be split into &quot;RL&quot;, &quot;RR&quot;, &quot;RL&quot;,
 
 ---
 
-**My Solution:** [1221-Split-a-String-in-Balanced-Strings.c](./1221-Split-a-String-in-Balanced-Strings.c)
+**My Solution:** [1221-Split-a-String-in-Balanced-Strings.py](./1221-Split-a-String-in-Balanced-Strings.py)
