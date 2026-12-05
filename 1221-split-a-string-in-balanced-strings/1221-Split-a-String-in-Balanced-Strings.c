@@ -1,11 +1,11 @@
 int balancedStringSplit(char* s) {
-    int countL = 0, countR = 0, countMax = 0;
-    for (int i = 0; s[i]; i++) {
-        if (s[i] == 'L') countL++;
-        else             countR++;
-        if (countL == countR) {
+    int count = 0, countMax = 0;
+    while (*s) {
+        if (*s++ == 'L') count++;
+        else             count--;
+        if (!count) {
             countMax++;
-            countL = countR = 0;
+            count = 0;
         }
     }
     return countMax;
