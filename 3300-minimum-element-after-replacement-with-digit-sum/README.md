@@ -60,4 +60,4 @@
 
 ---
 
-**My Solution:** [3300-Minimum-Element-After-Replacement-With-Digit-Sum.c](./3300-Minimum-Element-After-Replacement-With-Digit-Sum.c)
+**My Solution:** [3300-Minimum-Element-After-Replacement-With-Digit-Sum.py](./3300-Minimum-Element-After-Replacement-With-Digit-Sum.py)
