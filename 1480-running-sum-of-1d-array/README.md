@@ -43,4 +43,4 @@
 
 ---
 
-**My Solution:** [1480-Running-Sum-of-1d-Array.c](./1480-Running-Sum-of-1d-Array.c)
+**My Solution:** [1480-Running-Sum-of-1d-Array.py](./1480-Running-Sum-of-1d-Array.py)
