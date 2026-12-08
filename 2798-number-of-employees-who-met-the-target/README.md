@@ -49,4 +49,4 @@ There are 0 employees who met the target.
 
 ---
 
-**My Solution:** [2798-Number-of-Employees-Who-Met-the-Target.c](./2798-Number-of-Employees-Who-Met-the-Target.c)
+**My Solution:** [2798-Number-of-Employees-Who-Met-the-Target.py](./2798-Number-of-Employees-Who-Met-the-Target.py)
