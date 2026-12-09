@@ -47,4 +47,4 @@
 
 ---
 
-**My Solution:** [3895-Count-Digit-Appearances.py](./3895-Count-Digit-Appearances.py)
+**My Solution:** [3895-Count-Digit-Appearances.c](./3895-Count-Digit-Appearances.c)
