@@ -41,4 +41,4 @@
 
 ---
 
-**My Solution:** [1528-Shuffle-String.c](./1528-Shuffle-String.c)
+**My Solution:** [1528-Shuffle-String.py](./1528-Shuffle-String.py)
