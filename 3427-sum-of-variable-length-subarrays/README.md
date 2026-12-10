@@ -111,4 +111,4 @@
 
 ---
 
-**My Solution:** [3427-Sum-of-Variable-Length-Subarrays.c](./3427-Sum-of-Variable-Length-Subarrays.c)
+**My Solution:** [3427-Sum-of-Variable-Length-Subarrays.py](./3427-Sum-of-Variable-Length-Subarrays.py)
