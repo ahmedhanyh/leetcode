@@ -50,4 +50,4 @@ There are 2 asterisks considered. Therefore, we return 2.</pre>
 
 ---
 
-**My Solution:** [2315-Count-Asterisks.c](./2315-Count-Asterisks.c)
+**My Solution:** [2315-Count-Asterisks.py](./2315-Count-Asterisks.py)
