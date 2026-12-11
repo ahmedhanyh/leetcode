@@ -67,4 +67,4 @@ nums       index     target
 
 ---
 
-**My Solution:** [1389-Create-Target-Array-in-the-Given-Order.c](./1389-Create-Target-Array-in-the-Given-Order.c)
+**My Solution:** [1389-Create-Target-Array-in-the-Given-Order.py](./1389-Create-Target-Array-in-the-Given-Order.py)
