@@ -66,4 +66,4 @@
 
 ---
 
-**My Solution:** [3884-First-Matching-Character-From-Both-Ends.py](./3884-First-Matching-Character-From-Both-Ends.py)
+**My Solution:** [3884-First-Matching-Character-From-Both-Ends.c](./3884-First-Matching-Character-From-Both-Ends.c)
