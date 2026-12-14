@@ -70,4 +70,4 @@ In total, 1 + 3 + 0 + 0 = 4 moves were used.
 
 ---
 
-**My Solution:** [2037-Minimum-Number-of-Moves-to-Seat-Everyone.c](./2037-Minimum-Number-of-Moves-to-Seat-Everyone.c)
+**My Solution:** [2037-Minimum-Number-of-Moves-to-Seat-Everyone.py](./2037-Minimum-Number-of-Moves-to-Seat-Everyone.py)
