@@ -55,4 +55,4 @@ The greatest common divisor of 3 and 3 is 3.
 
 ---
 
-**My Solution:** [1979-Find-Greatest-Common-Divisor-of-Array.c](./1979-Find-Greatest-Common-Divisor-of-Array.c)
+**My Solution:** [1979-Find-Greatest-Common-Divisor-of-Array.py](./1979-Find-Greatest-Common-Divisor-of-Array.py)
