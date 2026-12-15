@@ -57,4 +57,4 @@
 
 ---
 
-**My Solution:** [3174-Clear-Digits.py](./3174-Clear-Digits.py)
+**My Solution:** [3174-Clear-Digits.c](./3174-Clear-Digits.c)
