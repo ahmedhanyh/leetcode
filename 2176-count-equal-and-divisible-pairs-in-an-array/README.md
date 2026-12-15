@@ -40,4 +40,4 @@ There are 4 pairs that meet all the requirements:
 
 ---
 
-**My Solution:** [2176-Count-Equal-and-Divisible-Pairs-in-an-Array.c](./2176-Count-Equal-and-Divisible-Pairs-in-an-Array.c)
+**My Solution:** [2176-Count-Equal-and-Divisible-Pairs-in-an-Array.py](./2176-Count-Equal-and-Divisible-Pairs-in-an-Array.py)
