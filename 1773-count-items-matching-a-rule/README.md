@@ -47,4 +47,4 @@
 
 ---
 
-**My Solution:** [1773-Count-Items-Matching-a-Rule.c](./1773-Count-Items-Matching-a-Rule.c)
+**My Solution:** [1773-Count-Items-Matching-a-Rule.py](./1773-Count-Items-Matching-a-Rule.py)
