@@ -155,4 +155,4 @@ The smallest element of averages, 5.5, is returned.</div>
 
 ---
 
-**My Solution:** [3194-Minimum-Average-of-Smallest-and-Largest-Elements.py](./3194-Minimum-Average-of-Smallest-and-Largest-Elements.py)
+**My Solution:** [3194-Minimum-Average-of-Smallest-and-Largest-Elements.c](./3194-Minimum-Average-of-Smallest-and-Largest-Elements.c)
