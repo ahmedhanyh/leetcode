@@ -47,4 +47,4 @@
 
 ---
 
-**My Solution:** [1464-Maximum-Product-of-Two-Elements-in-an-Array.c](./1464-Maximum-Product-of-Two-Elements-in-an-Array.c)
+**My Solution:** [1464-Maximum-Product-of-Two-Elements-in-an-Array.py](./1464-Maximum-Product-of-Two-Elements-in-an-Array.py)
