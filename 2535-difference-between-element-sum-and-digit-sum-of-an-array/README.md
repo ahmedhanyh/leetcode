@@ -51,4 +51,4 @@ The absolute difference between the element sum and digit sum is |10 - 10| = 0.
 
 ---
 
-**My Solution:** [2535-Difference-Between-Element-Sum-and-Digit-Sum-of-an-Array.c](./2535-Difference-Between-Element-Sum-and-Digit-Sum-of-an-Array.c)
+**My Solution:** [2535-Difference-Between-Element-Sum-and-Digit-Sum-of-an-Array.py](./2535-Difference-Between-Element-Sum-and-Digit-Sum-of-an-Array.py)
