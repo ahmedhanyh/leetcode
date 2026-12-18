@@ -48,4 +48,4 @@ answer = [7,1,3,9].
 
 ---
 
-**My Solution:** [2553-Separate-the-Digits-in-an-Array.c](./2553-Separate-the-Digits-in-an-Array.c)
+**My Solution:** [2553-Separate-the-Digits-in-an-Array.py](./2553-Separate-the-Digits-in-an-Array.py)
