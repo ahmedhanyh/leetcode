@@ -6,16 +6,11 @@
  * };
  */
 struct ListNode* middleNode(struct ListNode* head) {
-    int length = 0;
-    struct ListNode *node = head;
-    while (node) {
-        length++;
-        node = node->next;
+    struct ListNode *slow, *fast;
+    slow = fast = head;
+    while (fast && fast->next) {
+        slow = slow->next;
+        fast = fast->next->next;
     }
-    length /= 2;
-    while (length) {
-        head = head->next;
-        length--;
-    }
-    return head;
+    return slow;
 }
