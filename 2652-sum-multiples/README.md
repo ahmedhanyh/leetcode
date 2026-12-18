@@ -45,4 +45,4 @@
 
 ---
 
-**My Solution:** [2652-Sum-Multiples.c](./2652-Sum-Multiples.c)
+**My Solution:** [2652-Sum-Multiples.py](./2652-Sum-Multiples.py)
