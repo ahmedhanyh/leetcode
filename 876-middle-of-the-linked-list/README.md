@@ -38,4 +38,4 @@
 
 ---
 
-**My Solution:** [876-Middle-of-the-Linked-List.c](./876-Middle-of-the-Linked-List.c)
+**My Solution:** [876-Middle-of-the-Linked-List.py](./876-Middle-of-the-Linked-List.py)
