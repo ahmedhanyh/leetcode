@@ -66,4 +66,4 @@ We return true because 0 + 0 == 0.
 
 ---
 
-**My Solution:** [1880-Check-if-Word-Equals-Summation-of-Two-Words.c](./1880-Check-if-Word-Equals-Summation-of-Two-Words.c)
+**My Solution:** [1880-Check-if-Word-Equals-Summation-of-Two-Words.py](./1880-Check-if-Word-Equals-Summation-of-Two-Words.py)
