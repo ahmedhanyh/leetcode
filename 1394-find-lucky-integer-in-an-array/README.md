@@ -46,4 +46,4 @@
 
 ---
 
-**My Solution:** [1394-Find-Lucky-Integer-in-an-Array.c](./1394-Find-Lucky-Integer-in-an-Array.c)
+**My Solution:** [1394-Find-Lucky-Integer-in-an-Array.py](./1394-Find-Lucky-Integer-in-an-Array.py)
