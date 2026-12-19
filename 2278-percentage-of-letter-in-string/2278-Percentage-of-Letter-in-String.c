@@ -1,9 +1,8 @@
 int percentageLetter(char* s, char letter) {
     int letterCount = 0, length = 0;
-    while (*s) {
+    for (; *s; s++) {
         if (*s == letter) letterCount++;
         length++;
-        s++;
     }
-    return (letterCount / (double) length) * 100;
+    return letterCount * 100 / length;
 }

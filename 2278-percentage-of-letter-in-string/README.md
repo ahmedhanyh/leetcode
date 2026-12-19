@@ -38,4 +38,4 @@ The percentage of characters in s that equal the letter &#39;k&#39; is 0%, so we
 
 ---
 
-**My Solution:** [2278-Percentage-of-Letter-in-String.py](./2278-Percentage-of-Letter-in-String.py)
+**My Solution:** [2278-Percentage-of-Letter-in-String.c](./2278-Percentage-of-Letter-in-String.c)
