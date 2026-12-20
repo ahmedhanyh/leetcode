@@ -46,4 +46,4 @@
 
 ---
 
-**My Solution:** [1748-Sum-of-Unique-Elements.c](./1748-Sum-of-Unique-Elements.c)
+**My Solution:** [1748-Sum-of-Unique-Elements.py](./1748-Sum-of-Unique-Elements.py)
