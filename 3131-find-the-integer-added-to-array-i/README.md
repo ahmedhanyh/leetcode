@@ -81,4 +81,4 @@
 
 ---
 
-**My Solution:** [3131-Find-the-Integer-Added-to-Array-I.c](./3131-Find-the-Integer-Added-to-Array-I.c)
+**My Solution:** [3131-Find-the-Integer-Added-to-Array-I.py](./3131-Find-the-Integer-Added-to-Array-I.py)
