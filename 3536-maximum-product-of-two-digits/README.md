@@ -71,4 +71,4 @@
 
 ---
 
-**My Solution:** [3536-Maximum-Product-of-Two-Digits.c](./3536-Maximum-Product-of-Two-Digits.c)
+**My Solution:** [3536-Maximum-Product-of-Two-Digits.py](./3536-Maximum-Product-of-Two-Digits.py)
