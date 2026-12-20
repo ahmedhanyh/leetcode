@@ -60,4 +60,4 @@
 
 ---
 
-**My Solution:** [3917-Count-Indices-With-Opposite-Parity.c](./3917-Count-Indices-With-Opposite-Parity.c)
+**My Solution:** [3917-Count-Indices-With-Opposite-Parity.py](./3917-Count-Indices-With-Opposite-Parity.py)
