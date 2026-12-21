@@ -46,4 +46,4 @@ At the begining of round two, nums = [5,4]. Now, first Alice removes 4 and then 
 
 ---
 
-**My Solution:** [2974-Minimum-Number-Game.py](./2974-Minimum-Number-Game.py)
+**My Solution:** [2974-Minimum-Number-Game.c](./2974-Minimum-Number-Game.c)
