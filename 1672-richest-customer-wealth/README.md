@@ -53,4 +53,4 @@ The 2nd customer is the richest with a wealth of 10.</pre>
 
 ---
 
-**My Solution:** [1672-Richest-Customer-Wealth.c](./1672-Richest-Customer-Wealth.c)
+**My Solution:** [1672-Richest-Customer-Wealth.py](./1672-Richest-Customer-Wealth.py)
