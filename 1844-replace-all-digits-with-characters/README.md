@@ -54,4 +54,4 @@
 
 ---
 
-**My Solution:** [1844-Replace-All-Digits-with-Characters.c](./1844-Replace-All-Digits-with-Characters.c)
+**My Solution:** [1844-Replace-All-Digits-with-Characters.py](./1844-Replace-All-Digits-with-Characters.py)
