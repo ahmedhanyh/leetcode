@@ -77,4 +77,4 @@
 
 ---
 
-**My Solution:** [3838-Weighted-Word-Mapping.py](./3838-Weighted-Word-Mapping.py)
+**My Solution:** [3838-Weighted-Word-Mapping.c](./3838-Weighted-Word-Mapping.c)
