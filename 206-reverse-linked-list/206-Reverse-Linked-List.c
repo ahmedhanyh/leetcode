@@ -5,11 +5,9 @@
  *     struct ListNode *next;
  * };
  */
-typedef struct ListNode Node;
-
 struct ListNode* reverseList(struct ListNode* head) {
     int stack[5000] = { 0 }, top = -1;
-    Node *node = head;
+    struct ListNode *node = head;
     while (node) {
         stack[++top] = node->val;
         node = node->next;
