@@ -54,4 +54,4 @@ Step 4) 1 is odd; subtract 1 and obtain 0.
 
 ---
 
-**My Solution:** [1342-Number-of-Steps-to-Reduce-a-Number-to-Zero.c](./1342-Number-of-Steps-to-Reduce-a-Number-to-Zero.c)
+**My Solution:** [1342-Number-of-Steps-to-Reduce-a-Number-to-Zero.py](./1342-Number-of-Steps-to-Reduce-a-Number-to-Zero.py)
