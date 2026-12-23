@@ -44,4 +44,4 @@
 
 ---
 
-**My Solution:** [206-Reverse-Linked-List.c](./206-Reverse-Linked-List.c)
+**My Solution:** [206-Reverse-Linked-List.py](./206-Reverse-Linked-List.py)
