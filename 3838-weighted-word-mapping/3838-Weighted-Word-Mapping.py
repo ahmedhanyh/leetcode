@@ -6,8 +6,4 @@ class Solution:
         return weight
 
     def mapWordWeights(self, words: list[str], weights: list[int]) -> str:
-        resultLetters = []
-        for word in words:
-            weight = self.wordWeight(word, weights)
-            resultLetters.append(chr(ord('z') - (weight % 26)))
-        return "".join(resultLetters)
+        return "".join(chr(ord('z') - self.wordWeight(word, weights) % 26) for word in words)
