@@ -56,4 +56,4 @@
 
 ---
 
-**My Solution:** [3285-Find-Indices-of-Stable-Mountains.c](./3285-Find-Indices-of-Stable-Mountains.c)
+**My Solution:** [3285-Find-Indices-of-Stable-Mountains.py](./3285-Find-Indices-of-Stable-Mountains.py)
