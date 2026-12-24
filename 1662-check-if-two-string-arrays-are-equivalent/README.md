@@ -48,4 +48,4 @@ The strings are the same, so return true.</pre>
 
 ---
 
-**My Solution:** [1662-Check-If-Two-String-Arrays-are-Equivalent.c](./1662-Check-If-Two-String-Arrays-are-Equivalent.c)
+**My Solution:** [1662-Check-If-Two-String-Arrays-are-Equivalent.py](./1662-Check-If-Two-String-Arrays-are-Equivalent.py)
