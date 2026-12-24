@@ -39,4 +39,4 @@
 
 ---
 
-**My Solution:** [1941-Check-if-All-Characters-Have-Equal-Number-of-Occurrences.c](./1941-Check-if-All-Characters-Have-Equal-Number-of-Occurrences.c)
+**My Solution:** [1941-Check-if-All-Characters-Have-Equal-Number-of-Occurrences.py](./1941-Check-if-All-Characters-Have-Equal-Number-of-Occurrences.py)
