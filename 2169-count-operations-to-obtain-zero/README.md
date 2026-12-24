@@ -51,4 +51,4 @@ So the total number of operations required is 1.
 
 ---
 
-**My Solution:** [2169-Count-Operations-to-Obtain-Zero.py](./2169-Count-Operations-to-Obtain-Zero.py)
+**My Solution:** [2169-Count-Operations-to-Obtain-Zero.c](./2169-Count-Operations-to-Obtain-Zero.c)
