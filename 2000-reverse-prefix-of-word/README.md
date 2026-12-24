@@ -54,4 +54,4 @@ You should not do any reverse operation, the resulting string is &quot;abcd&quot
 
 ---
 
-**My Solution:** [2000-Reverse-Prefix-of-Word.c](./2000-Reverse-Prefix-of-Word.c)
+**My Solution:** [2000-Reverse-Prefix-of-Word.py](./2000-Reverse-Prefix-of-Word.py)
