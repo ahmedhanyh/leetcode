@@ -1,8 +1,7 @@
 char* reversePrefix(char* word, char ch) {
-    char *start, *end, tmp;
-    start = end = word;
-    while (*end && *end != ch) end++;
-    while (*end && start < end) {
+    char *start = word, *end = strchr(word, ch);
+    char tmp;
+    while (start < end) {
         tmp = *start;
         *start = *end;
         *end = tmp;
