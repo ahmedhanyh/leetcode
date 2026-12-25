@@ -46,4 +46,4 @@
 
 ---
 
-**My Solution:** [2520-Count-the-Digits-That-Divide-a-Number.c](./2520-Count-the-Digits-That-Divide-a-Number.c)
+**My Solution:** [2520-Count-the-Digits-That-Divide-a-Number.py](./2520-Count-the-Digits-That-Divide-a-Number.py)
