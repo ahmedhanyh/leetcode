@@ -37,4 +37,4 @@
 
 ---
 
-**My Solution:** [1832-Check-if-the-Sentence-Is-Pangram.py](./1832-Check-if-the-Sentence-Is-Pangram.py)
+**My Solution:** [1832-Check-if-the-Sentence-Is-Pangram.c](./1832-Check-if-the-Sentence-Is-Pangram.c)
