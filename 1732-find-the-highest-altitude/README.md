@@ -39,4 +39,4 @@
 
 ---
 
-**My Solution:** [1732-Find-the-Highest-Altitude.c](./1732-Find-the-Highest-Altitude.c)
+**My Solution:** [1732-Find-the-Highest-Altitude.py](./1732-Find-the-Highest-Altitude.py)
