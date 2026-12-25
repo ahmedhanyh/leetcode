@@ -55,4 +55,4 @@ The final answer = 10.
 
 ---
 
-**My Solution:** [2500-Delete-Greatest-Value-in-Each-Row.c](./2500-Delete-Greatest-Value-in-Each-Row.c)
+**My Solution:** [2500-Delete-Greatest-Value-in-Each-Row.py](./2500-Delete-Greatest-Value-in-Each-Row.py)
