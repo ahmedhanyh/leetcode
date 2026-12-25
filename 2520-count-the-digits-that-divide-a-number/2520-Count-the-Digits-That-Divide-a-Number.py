@@ -1,8 +1,3 @@
 class Solution:
     def countDigits(self, num: int) -> int:
-        count, digits = 0, num
-        while digits:
-            if num % (digits % 10) == 0:
-                count += 1
-            digits //= 10
-        return count
+        return len([digit for digit in str(num) if num % int(digit) == 0])
