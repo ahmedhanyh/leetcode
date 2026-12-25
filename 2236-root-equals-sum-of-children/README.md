@@ -40,4 +40,4 @@
 
 ---
 
-**My Solution:** [2236-Root-Equals-Sum-of-Children.c](./2236-Root-Equals-Sum-of-Children.c)
+**My Solution:** [2236-Root-Equals-Sum-of-Children.py](./2236-Root-Equals-Sum-of-Children.py)
