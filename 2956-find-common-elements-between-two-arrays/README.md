@@ -67,4 +67,4 @@
 
 ---
 
-**My Solution:** [2956-Find-Common-Elements-Between-Two-Arrays.c](./2956-Find-Common-Elements-Between-Two-Arrays.c)
+**My Solution:** [2956-Find-Common-Elements-Between-Two-Arrays.py](./2956-Find-Common-Elements-Between-Two-Arrays.py)
