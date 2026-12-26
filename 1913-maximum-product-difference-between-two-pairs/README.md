@@ -45,4 +45,4 @@ The product difference is (9 * 8) - (2 * 4) = 64.
 
 ---
 
-**My Solution:** [1913-Maximum-Product-Difference-Between-Two-Pairs.c](./1913-Maximum-Product-Difference-Between-Two-Pairs.c)
+**My Solution:** [1913-Maximum-Product-Difference-Between-Two-Pairs.py](./1913-Maximum-Product-Difference-Between-Two-Pairs.py)
