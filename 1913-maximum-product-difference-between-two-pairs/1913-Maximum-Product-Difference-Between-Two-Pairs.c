@@ -1,8 +1,21 @@
-int cmp(const void *a, const void *b) {
-    return *((int *) a) - *((int *) b);
-}
-
 int maxProductDifference(int* nums, int numsSize){
-    qsort(nums, numsSize, sizeof(int), cmp);
-    return (nums[numsSize - 2] * nums[numsSize - 1]) - (nums[0] * nums[1]);
+    int smallest, secondSmallest, largest, secondLargest;
+    smallest = secondSmallest = 10000;
+    largest = secondLargest = 0;
+    for (int i = 0; i < numsSize; i++) {
+        if (nums[i] < smallest) {
+            secondSmallest = smallest;
+            smallest = nums[i];
+        } else if (nums[i] < secondSmallest) {
+            secondSmallest = nums[i];
+        }
+
+        if (nums[i] > largest) {
+            secondLargest = largest;
+            largest = nums[i];
+        } else if (nums[i] > secondLargest) {
+            secondLargest = nums[i];
+        }
+    }
+    return (largest * secondLargest) - (smallest * secondSmallest);
 }
