@@ -49,4 +49,4 @@
 
 ---
 
-**My Solution:** [1935-Maximum-Number-of-Words-You-Can-Type.c](./1935-Maximum-Number-of-Words-You-Can-Type.c)
+**My Solution:** [1935-Maximum-Number-of-Words-You-Can-Type.py](./1935-Maximum-Number-of-Words-You-Can-Type.py)
