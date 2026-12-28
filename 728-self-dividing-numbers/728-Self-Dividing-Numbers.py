@@ -8,8 +8,4 @@ class Solution:
         return True
 
     def selfDividingNumbers(self, left: int, right: int) -> list[int]:
-        result = []
-        for n in range(left, right + 1):
-            if self.isSelfDividing(n):
-                result.append(n)
-        return result
+        return [n for n in range(left, right + 1) if self.isSelfDividing(n)]
