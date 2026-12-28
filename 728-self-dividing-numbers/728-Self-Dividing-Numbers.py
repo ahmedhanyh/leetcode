@@ -1,22 +1,14 @@
-/**
- * Note: The returned array must be malloced, assume caller calls free().
- */
-bool isSelfDividing(int n) {
-    int m = n;
-    while (m) {
-        if (m % 10 == 0 || n % (m % 10))
-            return false;
-        m /= 10;
-    }
-    return true;
-}
-
-int* selfDividingNumbers(int left, int right, int* returnSize) {
-    int *result = malloc((right - left + 1) * sizeof(int));
-    *returnSize = 0;
-    for (int num = left; num <= right; num++) {
-        if (isSelfDividing(num))
-            result[(*returnSize)++] = num;
-    }
-    return result;
-}
+class Solution:
+    def selfDividingNumbers(self, left: int, right: int) -> list[int]:
+        result = []
+        for n in range(left, right + 1):
+            selfDividing = True
+            m = n
+            while m:
+                if m % 10 == 0 or n % (m % 10):
+                    selfDividing = False
+                    break
+                m //= 10
+            if selfDividing:
+                result.append(n)
+        return result
