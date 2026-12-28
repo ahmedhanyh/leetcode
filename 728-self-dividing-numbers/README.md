@@ -34,4 +34,4 @@
 
 ---
 
-**My Solution:** [728-Self-Dividing-Numbers.py](./728-Self-Dividing-Numbers.py)
+**My Solution:** [728-Self-Dividing-Numbers.c](./728-Self-Dividing-Numbers.c)
