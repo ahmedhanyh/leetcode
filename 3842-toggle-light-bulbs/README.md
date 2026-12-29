@@ -65,4 +65,4 @@
 
 ---
 
-**My Solution:** [3842-Toggle-Light-Bulbs.c](./3842-Toggle-Light-Bulbs.c)
+**My Solution:** [3842-Toggle-Light-Bulbs.py](./3842-Toggle-Light-Bulbs.py)
