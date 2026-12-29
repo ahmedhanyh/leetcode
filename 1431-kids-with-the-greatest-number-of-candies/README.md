@@ -55,4 +55,4 @@ Kid 1 will always have the greatest number of candies, even if a different kid i
 
 ---
 
-**My Solution:** [1431-Kids-With-the-Greatest-Number-of-Candies.c](./1431-Kids-With-the-Greatest-Number-of-Candies.c)
+**My Solution:** [1431-Kids-With-the-Greatest-Number-of-Candies.py](./1431-Kids-With-the-Greatest-Number-of-Candies.py)
