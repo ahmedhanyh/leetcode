@@ -62,4 +62,4 @@ So, the answer is 2.
 
 ---
 
-**My Solution:** [2960-Count-Tested-Devices-After-Test-Operations.c](./2960-Count-Tested-Devices-After-Test-Operations.c)
+**My Solution:** [2960-Count-Tested-Devices-After-Test-Operations.py](./2960-Count-Tested-Devices-After-Test-Operations.py)
