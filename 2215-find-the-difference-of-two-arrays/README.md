@@ -46,4 +46,4 @@ Every integer in nums2 is present in nums1. Therefore, answer[1] = [].
 
 ---
 
-**My Solution:** [2215-Find-the-Difference-of-Two-Arrays.c](./2215-Find-the-Difference-of-Two-Arrays.c)
+**My Solution:** [2215-Find-the-Difference-of-Two-Arrays.py](./2215-Find-the-Difference-of-Two-Arrays.py)
