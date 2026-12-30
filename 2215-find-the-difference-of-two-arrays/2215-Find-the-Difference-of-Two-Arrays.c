@@ -14,8 +14,8 @@ int** findDifference(int* nums1, int nums1Size, int* nums2, int nums2Size, int* 
         table2[nums2[i] + 1000] = 1;
     
     int **answer = malloc(2 * sizeof(int *));
-    answer[0] = malloc(1000 * sizeof(int));
-    answer[1] = malloc(1000 * sizeof(int));
+    answer[0] = malloc(nums1Size * sizeof(int));
+    answer[1] = malloc(nums2Size * sizeof(int));
     int answer1Size = 0, answer2Size = 0;
     
     for (int i = 0; i < nums1Size; i++) {
