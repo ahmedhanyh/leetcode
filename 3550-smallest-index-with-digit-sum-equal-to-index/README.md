@@ -68,4 +68,4 @@
 
 ---
 
-**My Solution:** [3550-Smallest-Index-With-Digit-Sum-Equal-to-Index.c](./3550-Smallest-Index-With-Digit-Sum-Equal-to-Index.c)
+**My Solution:** [3550-Smallest-Index-With-Digit-Sum-Equal-to-Index.py](./3550-Smallest-Index-With-Digit-Sum-Equal-to-Index.py)
