@@ -48,4 +48,4 @@
 
 ---
 
-**My Solution:** [2678-Number-of-Senior-Citizens.c](./2678-Number-of-Senior-Citizens.c)
+**My Solution:** [2678-Number-of-Senior-Citizens.py](./2678-Number-of-Senior-Citizens.py)
