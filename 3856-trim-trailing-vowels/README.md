@@ -60,4 +60,4 @@
 
 ---
 
-**My Solution:** [3856-Trim-Trailing-Vowels.c](./3856-Trim-Trailing-Vowels.c)
+**My Solution:** [3856-Trim-Trailing-Vowels.py](./3856-Trim-Trailing-Vowels.py)
