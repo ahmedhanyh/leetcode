@@ -40,4 +40,4 @@ Result = 32 - 11 = 21
 
 ---
 
-**My Solution:** [1281-Subtract-the-Product-and-Sum-of-Digits-of-an-Integer.c](./1281-Subtract-the-Product-and-Sum-of-Digits-of-an-Integer.c)
+**My Solution:** [1281-Subtract-the-Product-and-Sum-of-Digits-of-an-Integer.py](./1281-Subtract-the-Product-and-Sum-of-Digits-of-an-Integer.py)
