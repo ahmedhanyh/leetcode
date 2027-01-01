@@ -1,8 +1,7 @@
 class Solution:
     def subtractProductAndSum(self, n: int) -> int:
         _sum, product = 0, 1
-        while n:
-            _sum += n % 10
-            product *= n % 10
-            n //= 10
+        for d in str(n):
+            _sum += int(d)
+            product *= int(d)
         return product - _sum
