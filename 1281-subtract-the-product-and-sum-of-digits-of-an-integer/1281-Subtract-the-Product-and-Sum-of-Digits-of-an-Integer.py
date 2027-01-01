@@ -1,7 +1,6 @@
+from math import prod
+
 class Solution:
     def subtractProductAndSum(self, n: int) -> int:
-        _sum, product = 0, 1
-        for d in str(n):
-            _sum += int(d)
-            product *= int(d)
-        return product - _sum
+        digits = list(map(int, str(n)))
+        return prod(digits) - sum(digits)
