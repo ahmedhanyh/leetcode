@@ -82,4 +82,4 @@
 
 ---
 
-**My Solution:** [2716-Minimize-String-Length.c](./2716-Minimize-String-Length.c)
+**My Solution:** [2716-Minimize-String-Length.py](./2716-Minimize-String-Length.py)
