@@ -1,4 +1,15 @@
-class Solution:
-    def secondHighest(self, s: str) -> int:
-        sorted_digits = sorted(set([c for c in s if c.isdigit()]))
-        return -1 if len(sorted_digits) < 2 else int(sorted_digits[-2])
+int secondHighest(char* s) {
+    int max = -1, secondMax = -1, digit;
+    for (int i = 0; s[i]; i++) {
+        if (isdigit(s[i])) {
+            digit = s[i] - '0';
+            if (digit > max) {
+                secondMax = max;
+                max = digit;
+            } else if (digit < max && digit > secondMax) {
+                secondMax = s[i] - '0';
+            }
+        }
+    }
+    return secondMax;
+}
